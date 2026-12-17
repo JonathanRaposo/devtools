@@ -1,0 +1,8 @@
+*.class
+/build/
+.vscode/
+.idea/
+.DS_Store
+*.tmp
+*.log
+/devtools-0.1.0.jar
